@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+.bg-slate-50 {
+  background: #cdd2d6;
+}
+.bg-white {
+  background: #f2f0f0;
+}
+.rounded-2xl {
+  border-radius: 1rem;
+}
+.shadow-lg {
+  box-shadow: 0 10px 25px rgba(2, 6, 23, 0.08);
+}
+.border {
+  border: 2px solid #818285a8;
+}
